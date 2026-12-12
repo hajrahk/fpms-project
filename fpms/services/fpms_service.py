@@ -311,7 +311,7 @@ class FPMSService:
         if milestone.status == "Approved & Paid":
             raise ValidationError("Cannot request revision on an already paid milestone.")
 
-        milestone.status = "Revision Requested"
+        milestone.status = "Pending"
         if feedback.strip():
             milestone.deliverable_note = f"Revision feedback: {feedback.strip()}"
         self.milestones.update(milestone)

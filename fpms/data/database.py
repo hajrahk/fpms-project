@@ -76,7 +76,7 @@ def init_db(db_path: Path | str = DEFAULT_DB_PATH) -> None:
                 description TEXT NOT NULL,
                 amount_usd REAL NOT NULL CHECK(amount_usd > 0),
                 due_date TEXT NOT NULL,
-                status TEXT NOT NULL CHECK(status IN ('Pending', 'Submitted', 'Revision Requested', 'Approved & Paid')),
+                status TEXT NOT NULL CHECK(status IN ('Pending', 'Submitted', 'Approved & Paid')),
                 deliverable_note TEXT DEFAULT '',
                 created_at TEXT NOT NULL,
                 FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE

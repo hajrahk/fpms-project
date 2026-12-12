@@ -76,7 +76,6 @@ def status_badge(status: str) -> str:
         "Pending": "fpms-badge-blue",
         "In Progress": "fpms-badge-amber",
         "Submitted": "fpms-badge-amber",
-        "Revision Requested": "fpms-badge-red",
         "Rejected": "fpms-badge-red",
         "Completed": "fpms-badge-green",
         "Accepted": "fpms-badge-green",
